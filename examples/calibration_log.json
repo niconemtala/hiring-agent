@@ -1,0 +1,11 @@
+[
+  {
+    "seed": 42,
+    "sample_size": 10,
+    "spearman": 0.915,
+    "top3_overlap": 2,
+    "far_apart": [],
+    "wrong_drops": [],
+    "verdict": "Good agreement. The agent's ranking can be used to order the reading, not to decide."
+  }
+]

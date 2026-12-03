@@ -1,0 +1,13 @@
+review_id,rank,should_have_been_dropped,comment
+R08,1,,simulated reviewer
+R10,2,,simulated reviewer
+R06,3,,simulated reviewer
+R02,4,,simulated reviewer
+R03,5,,simulated reviewer
+R01,6,,simulated reviewer
+R05,7,,simulated reviewer
+R09,8,,simulated reviewer
+R07,9,,simulated reviewer
+R04,10,,simulated reviewer
+D1,,yes,simulated reviewer
+D2,,yes,simulated reviewer

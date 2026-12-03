@@ -1,0 +1,23 @@
+# Runs on every push and pull request. A failing bias test fails the build.
+name: bias-checks
+
+on: [push, pull_request]
+
+jobs:
+  bias:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - name: Bias tests (one per protected characteristic)
+        run: python -m pytest -q tests/test_bias.py
+      - name: Other tests
+        run: python -m pytest -q tests/test_agent.py
+      - name: Full screen on the synthetic pool (the bias guard blocks on any failure)
+        run: |
+          python make_data.py
+          python agent.py screen
+          python check.py

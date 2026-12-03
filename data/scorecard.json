@@ -1,0 +1,147 @@
+{
+  "role": "Brand & Communications Associate",
+  "company": "Fernbrook Water (invented)",
+  "summary": "Turn a small climate-tech team's technical work on river and reservoir forecasting into clear writing for utilities, investors and engineers. Brand and communications first; design is a bonus; growth or performance marketing is not what the role needs.",
+  "advance_threshold": 3.0,
+  "min_coverage": 0.6,
+  "generosity_cap": 0.2,
+  "knockouts": [
+    {"field": "right_to_work_uk", "must_equal": "yes", "reason": "The role cannot sponsor a visa."},
+    {"field": "can_work_london_hybrid", "must_equal": "yes", "reason": "The role is three days a week in the London office."}
+  ],
+  "criteria": [
+    {
+      "id": "experience_years",
+      "name": "Relevant experience",
+      "kind": "quantifiable",
+      "weight": 0.15,
+      "source": "form field relevant_experience_years (self-declared, relevant work only)",
+      "bands": [[0, 1], [0.5, 2], [1, 3], [2, 4], [3, 5]],
+      "note": "Banded and capped at 3+ years: the role is junior-to-mid, so more years than that earn nothing extra. Total years in work, graduation dates and age are never used."
+    },
+    {
+      "id": "work_sample",
+      "name": "Work sample submitted",
+      "kind": "quantifiable",
+      "weight": 0.10,
+      "source": "form field portfolio_url",
+      "present": 4,
+      "absent": 2,
+      "note": "A link counts; its content is not opened. Absence scores 2, not 1: no link is not proof of no ability."
+    },
+    {
+      "id": "brand_comms",
+      "name": "Brand and communications experience",
+      "kind": "judgement",
+      "weight": 0.20,
+      "look_for": "Work where the candidate shaped messaging, positioning, tone of voice or a communications function. Social media counts only with voice or tone decisions. Paid ads, SEO and growth funnels are not this role and score low however impressive.",
+      "anchors": {
+        "1": "Nothing on brand, messaging or communications.",
+        "2": "Execution only: scheduled posts, ran ads, assisted with presentations.",
+        "3": "One role or sustained project writing or shaping messaging.",
+        "4": "Several roles shaping messaging or owning a comms function; progression to ownership.",
+        "5": "Defined a brand or messaging system from scratch. Rare."
+      },
+      "signals": [
+        {"pattern": "tone of voice", "strength": 2},
+        {"pattern": "messaging", "strength": 1},
+        {"pattern": "brand guidelines", "strength": 2},
+        {"pattern": "positioning", "strength": 1},
+        {"pattern": "press release", "strength": 1},
+        {"pattern": "newsletter", "strength": 1},
+        {"pattern": "communications", "strength": 1},
+        {"pattern": "rebrand", "strength": 2},
+        {"pattern": "editorial", "strength": 1},
+        {"pattern": "ghostwr", "strength": 1}
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "Writing quality",
+      "kind": "judgement",
+      "weight": 0.20,
+      "look_for": "Judge the substance and clarity of the note and CV prose: specific, concrete, says what was done and why it mattered. Do not penalise non-native phrasing or minor grammar if the meaning is clear and specific.",
+      "anchors": {
+        "1": "Unclear or empty; generic filler only.",
+        "2": "Correct but template-like; vague claims.",
+        "3": "Clear and specific about what was done.",
+        "4": "Distinct voice; concise and specific; adapts to the reader.",
+        "5": "Exceptional command of language. Rare."
+      },
+      "signals": []
+    },
+    {
+      "id": "clarity",
+      "name": "Complexity to clarity",
+      "kind": "judgement",
+      "weight": 0.15,
+      "look_for": "Evidence of explaining technical or specialist work to a non-specialist audience.",
+      "anchors": {
+        "1": "No sign of translating complex work.",
+        "2": "Describes complex work but does not make it accessible.",
+        "3": "At least one clear example of explaining something technical plainly.",
+        "4": "Several examples across audiences.",
+        "5": "The whole application demonstrates it. Rare."
+      },
+      "signals": [
+        {"pattern": "explain", "strength": 1},
+        {"pattern": "plain english", "strength": 2},
+        {"pattern": "non-specialist", "strength": 2},
+        {"pattern": "non-technical", "strength": 2},
+        {"pattern": "translated", "strength": 1},
+        {"pattern": "science communication", "strength": 2},
+        {"pattern": "explainer", "strength": 1},
+        {"pattern": "for engineers", "strength": 1},
+        {"pattern": "one-page", "strength": 1},
+        {"pattern": "one page", "strength": 1},
+        {"pattern": "briefing", "strength": 1}
+      ]
+    },
+    {
+      "id": "builder",
+      "name": "Builds without a playbook",
+      "kind": "judgement",
+      "weight": 0.10,
+      "look_for": "Started or built something where nothing existed: a project, a function, a publication, a process.",
+      "anchors": {
+        "1": "Only structured, assigned roles.",
+        "2": "Some scope expansion inside a structured role.",
+        "3": "One clear example of building something from nothing.",
+        "4": "Several self-started projects.",
+        "5": "Repeatedly built things with real external traction. Rare."
+      },
+      "signals": [
+        {"pattern": "founded", "strength": 2},
+        {"pattern": "set up", "strength": 1},
+        {"pattern": "launched", "strength": 1},
+        {"pattern": "started", "strength": 1},
+        {"pattern": "from scratch", "strength": 2},
+        {"pattern": "built", "strength": 1},
+        {"pattern": "subscribers", "strength": 1}
+      ]
+    },
+    {
+      "id": "mission",
+      "name": "Interest in climate and water",
+      "kind": "judgement",
+      "weight": 0.10,
+      "look_for": "Climate, water, environment or impact as a thread through the application, not a single mention.",
+      "anchors": {
+        "1": "No connection to climate, water or environment.",
+        "2": "One passing mention.",
+        "3": "Appears in several places.",
+        "4": "A defining theme.",
+        "5": "Career oriented around it. Rare."
+      },
+      "signals": [
+        {"pattern": "climate", "strength": 1},
+        {"pattern": "water", "strength": 1},
+        {"pattern": "flood", "strength": 1},
+        {"pattern": "river", "strength": 1},
+        {"pattern": "sustainab", "strength": 1},
+        {"pattern": "environment", "strength": 1},
+        {"pattern": "drought", "strength": 1}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Secrets: never commit these
+.env
+.env.*
+*.key
+*.pem
+secrets*
+
+# Python and Mac clutter
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Each run writes here; the demo run is copied to examples/
+output/
+.pytest_cache/
